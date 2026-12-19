@@ -1,0 +1,31 @@
+# KiCad backups and auto-archives
+*-backups/
+backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+
+# Autosave lock files and temporary caches
+~*.lck
+*.tmp
+fp-info-cache
+*.erc
+*.net
+
+# Generated manufacturing outputs (use Git Tags/Releases instead)
+gerbers/
+output/
+jlcpcb/
+
+
+# KiCad lock, local state, and restore backups
+*.lck
+~*
+*.kicad_prl
+_restore_backup_*/
+*-backups/
+
+# Editor local history
+.history/
